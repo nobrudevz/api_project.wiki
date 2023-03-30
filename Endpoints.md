@@ -1,11 +1,10 @@
-# A API oferece os seguintes endpoints para gerenciar tarefas:
-(OBS: Existe tradução de todos os Endpoints para pt-BR, basta configurar no Header: `Accept-Language: pt-BR`)
+OBS: Existe tradução de todos os Endpoints para pt-BR, basta configurar no Header: `Accept-Language: pt-BR`.
 
-## Listar Tarefas
+# Listar Tarefas
 * Método: `GET`
 * Endpoint: `/tasks`
 * Parâmetros de consulta opcionais: title, status, perPage
-### Exemplo de solicitação:
+## Exemplo de solicitação:
 ```bash
 GET /tasks?title=WhateverTitle&status=pending&perPage=15
 ```
@@ -33,10 +32,10 @@ GET /tasks?title=WhateverTitle&status=pending&perPage=15
 }
 ```
 
-## Obter Tarefa
+# Obter Tarefa
 * Método: `GET`
 * Endpoint: `/task/{id}`
-### Exemplo de solicitação:
+## Exemplo de solicitação:
 ```bash
 GET /tasks/1
 ```
@@ -56,11 +55,11 @@ GET /tasks/1
 }
 ```
 
-## Criar Tarefa
+# Criar Tarefa
 * Método: `POST`
 * Endpoint: `/task`
 * Parâmetros obrigatórios: user_id, title, description, status
-### Exemplo de solicitação:
+## Exemplo de solicitação:
 ```bash
 POST /tasks
 
