@@ -1,4 +1,4 @@
-OBS: Existe tradução de todos os Endpoints para pt-BR, basta configurar no Header: `Accept-Language: pt-BR`.
+OBS: Existe tradução de todos os Endpoints para `Português brasileiro`, basta configurar no Header: `Accept-Language: pt-BR`.
 
 # Listar Tarefas
 * Método: `GET`
