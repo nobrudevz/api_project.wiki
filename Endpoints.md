@@ -18,8 +18,8 @@ GET /tasks?title=WhateverTitle&status=pending&perPage=15
       {
         "id": 1,
         "user_id": 1,
-        "title": "Tarefa 1",
-        "description": "Descrição da tarefa 1",
+        "title": "Task 1",
+        "description": "Task description 1",
         "status": "pending",
         "created_at": "2023-04-01T12:00:00.000000Z",
         "updated_at": "2023-04-01T12:00:00.000000Z"
@@ -46,8 +46,8 @@ GET /tasks/1
   "data": {
     "id": 1,
     "user_id": 1,
-    "title": "Tarefa 1",
-    "description": "Descrição da tarefa 1",
+    "title": "Task 1",
+    "description": "Task description 1",
     "status": "pending",
     "created_at": "2023-04-01T12:00:00.000000Z",
     "updated_at": "2023-04-01T12:00:00.000000Z"
@@ -65,8 +65,8 @@ POST /tasks
 
 {
   "user_id": 1,
-  "title": "Nova tarefa",
-  "description": "Descrição da nova tarefa",
+  "title": "New task",
+  "description": "Description of the new task",
   "status": "pending"
 }
 ```
@@ -77,8 +77,8 @@ POST /tasks
   "data": {
     "id": 2,
     "user_id": 1,
-    "title": "Nova tarefa",
-    "description": "Descrição da nova tarefa",
+    "title": "New task",
+    "description": "Description of the new task",
     "status": "pending",
     "created_at": "2023-04-01T12:00:00.000000Z",
     "updated_at": "2023-04-01T12:00:00.000000Z"
