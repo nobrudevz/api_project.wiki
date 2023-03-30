@@ -85,3 +85,47 @@ POST /tasks
   }
 }
 ```
+
+# Atualizar Tarefa
+* Método: `PUT`
+* Endpoint: `/task/{id}`
+* Parâmetros obrigatórios: `title`, `description`, `status`
+## Exemplo de solicitação
+```bash
+PUT /tasks/1
+
+{
+  "title": "Tarefa atualizada",
+  "description": "Descrição da tarefa atualizada",
+  "status": "completed"
+}
+```
+## Exemplo de resposta:
+```json
+{
+  "message": "Task updated",
+  "data": {
+    "id": 1,
+    "user_id": 1,
+    "title": "Updated task",
+    "description": "Updated task description",
+    "status": "completed",
+    "created_at": "2023-04-01T12:00:00.000000Z",
+    "updated_at": "2023-04-01T12:00:00.000000Z"
+  }
+}
+```
+
+# Excluir Tarefa
+* Método: `DELETE`
+* Endpoint: `/task/{id}`
+## Exemplo de solicitação
+```bash
+DELETE /tasks/1
+```
+## Exemplo de resposta:
+```json
+{
+  "message": "Task deleted"
+}
+```
