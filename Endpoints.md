@@ -4,11 +4,11 @@ OBS: Existe tradução de todos os Endpoints para pt-BR, basta configurar no Hea
 * Método: `GET`
 * Endpoint: `/tasks`
 * Parâmetros de consulta opcionais: title, status, perPage
-## Exemplo de solicitação:
+## Exemplo de solicitação
 ```bash
 GET /tasks?title=WhateverTitle&status=pending&perPage=15
 ```
-### Exemplo de resposta:
+## Exemplo de resposta
 ```json
 {
   "message": "Tasks retrieved",
@@ -35,11 +35,11 @@ GET /tasks?title=WhateverTitle&status=pending&perPage=15
 # Obter Tarefa
 * Método: `GET`
 * Endpoint: `/task/{id}`
-## Exemplo de solicitação:
+## Exemplo de solicitação
 ```bash
 GET /tasks/1
 ```
-### Exemplo de resposta:
+## Exemplo de resposta
 ```json
 {
   "message": "Task retrieved",
@@ -59,7 +59,7 @@ GET /tasks/1
 * Método: `POST`
 * Endpoint: `/task`
 * Parâmetros obrigatórios: user_id, title, description, status
-## Exemplo de solicitação:
+## Exemplo de solicitação
 ```bash
 POST /tasks
 
@@ -70,7 +70,7 @@ POST /tasks
   "status": "pending"
 }
 ```
-### Exemplo de resposta:
+## Exemplo de resposta:
 ```json
 {
   "message": "Task created",
