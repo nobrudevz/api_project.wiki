@@ -59,6 +59,7 @@ GET /tasks/1
 * Método: `POST`
 * Endpoint: `/task`
 * Parâmetros obrigatórios: `user_id`, `title`, `description`, `status`
+* Restrições: Um usuário não pode ter mais de 3 tarefas pendentes simultaneamente.
 ## Exemplo de solicitação
 ```bash
 POST /tasks
@@ -90,6 +91,7 @@ POST /tasks
 * Método: `PUT`
 * Endpoint: `/task/{id}`
 * Parâmetros obrigatórios: `title`, `description`, `status`
+* Restrições: Não é possível alterar o status de "completed" para "pending".
 ## Exemplo de solicitação
 ```bash
 PUT /tasks/1
