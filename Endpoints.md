@@ -90,7 +90,7 @@ POST /tasks
 # Atualizar Tarefa
 * Método: `PUT`
 * Endpoint: `/task/{id}`
-* Parâmetros obrigatórios: `title`, `description`, `status`
+* Parâmetros opcionais: `user_id`, `title`, `description`, `status`
 * Restrições: Não é possível alterar o status de "completed" para "pending".
 ## Exemplo de solicitação
 ```bash
