@@ -3,7 +3,7 @@ OBS: Existe tradução de todos os Endpoints para pt-BR, basta configurar no Hea
 # Listar Tarefas
 * Método: `GET`
 * Endpoint: `/tasks`
-* Parâmetros de consulta opcionais: title, status, page, perPage
+* Parâmetros de consulta opcionais: `title`, `status`, `page`, `perPage`
 ## Exemplo de solicitação
 ```bash
 GET /tasks?title=WhateverTitle&status=pending&perPage=15
@@ -58,7 +58,7 @@ GET /tasks/1
 # Criar Tarefa
 * Método: `POST`
 * Endpoint: `/task`
-* Parâmetros obrigatórios: user_id, title, description, status
+* Parâmetros obrigatórios: `user_id`, `title`, `description`, `status`
 ## Exemplo de solicitação
 ```bash
 POST /tasks
