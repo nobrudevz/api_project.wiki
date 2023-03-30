@@ -1,4 +1,5 @@
 # A API oferece os seguintes endpoints para gerenciar tarefas:
+(OBS: Existe tradução de todos os Endpoints para pt-BR, basta configurar no Header: `Accept-Language: pt-BR`)
 
 ## Listar Tarefas
 * Método: GET
@@ -27,7 +28,7 @@ GET /api/tasks?title=WhateverTitle&status=pending&perPage=15
       },
       ...
     ],
-    "per_page": 5,
+    "per_page": 15,
     "total": 10
   }
 }
