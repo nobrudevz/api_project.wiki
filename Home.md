@@ -1,0 +1,1 @@
+Bem-vindo à documentação da API do projeto de gerenciamento de tarefas. Este projeto é desenvolvido usando o framework Laravel e oferece uma API RESTful para gerenciar tarefas. Aqui você encontrará informações sobre como usar a API, incluindo detalhes sobre os endpoints disponíveis e exemplos de solicitações e respostas.
